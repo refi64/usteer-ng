@@ -124,9 +124,9 @@ void usteer_band_steering_perform_steer(struct usteer_local_node *ln)
 					disassoc_timer = (si->kick_time - current_time) / usteer_local_node_get_beacon_interval(ln);
 				else
 					disassoc_timer = 0;
-				usteer_ubus_band_steering_request(si, 0, true, disassoc_timer, true, validity_period);
+				usteer_ubus_band_steering_request(si, 2, true, disassoc_timer, true, validity_period);
 			} else
-				usteer_ubus_band_steering_request(si, 0, false, 0, true, validity_period);
+				usteer_ubus_band_steering_request(si, 2, false, 0, true, validity_period);
 		}
 
 		si->band_steering.below_snr = false;
